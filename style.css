@@ -479,14 +479,40 @@ h2 {
 
 @media (max-width: 760px) {
   body { font-size: 16px; }
-  .hero { padding: 64px 0 56px; }
-  .hero-grid { gap: 28px; padding: 24px; }
+
+  .header .wrap { height: 56px; gap: 12px; }
+  .header nav { gap: 14px; font-size: 13px; }
+
+  .hero { padding: 40px 0 32px; }
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 20px;
+    border-radius: 18px;
+  }
+  .hero h1 { font-size: clamp(2rem, 9vw, 2.6rem); }
+  .herotext { font-size: 16px; margin-top: 18px; }
+  .portrait { width: 148px; height: 148px; }
+
+  .section, .contact { padding: 48px 0; }
+  .section-head { margin-bottom: 20px; }
+  .track-nav button { width: 34px; height: 34px; }
+
+  .project { grid-template-columns: 1fr; }
+  .project-media {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .project-body { padding: 20px; }
+  .project h3 { font-size: 22px; }
+
   .about-grid { grid-template-columns: 1fr; gap: 32px; }
   .about-grid > div:last-child {
     padding-left: 0;
     border-left: 0;
   }
-  .section, .contact { padding: 56px 0; }
-  .project-body { padding: 22px; }
-  .project h3 { font-size: 22px; }
+
+  .contact h2 { font-size: 1.6rem; }
 }
