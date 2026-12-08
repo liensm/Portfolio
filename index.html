@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio of Neil Mejia">
+  <link rel="icon" type="image/svg+xml" href="assets/letter-n.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Neil Mejia<span class="dot">.</span></a>
+    <nav aria-label="Main">
+      <a href="#proj">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">BS Computer Science · TIP Quezon City</p>
+        <h1>I build <em>software solutions</em> for user problems.</h1>
+        <p class="herotext">Computer Science student seeking a mandatory internship to apply technical skills and gain hands-on work experience</p>
+        <div class="actions">
+          <a class="btn ghost" href="mailto:neilseandeocampomejia@gmail.com">Email me</a>
+        </div>
+      </div>
+      <figure class="portrait-wrap">
+        <img class="portrait" src="assets/img/neil.jpg" alt="2x2 of Neil" width="600" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="proj">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <div class="track-nav">
+          <button type="button" data-scroll="-1" aria-label="Previous project">←</button>
+          <button type="button" data-scroll="1" aria-label="Next project">→</button>
+        </div>
+      </div>
+
+      <div class="projects-track">
+      <article class="project">
+        <div class="project-media" style="--tint:#e6ecf2">
+           <img src="assets/img/ADF.jpg" alt="Antipolo Disease Forecasting dashboard">
+        </div>
+        <div class="project-body">
+          <div>
+            <p class="project-meta">Undergraduate thesis · 2026 – present</p>
+            <h3>Antiplo Disease Forecasting System</h3>
+            <p class="project-desc">A decision-support system that predicts monthly infectious-disease cases counts up to 12 months ahead for ICD-10 disease blocks in Antipolo City.</p>
+            <h4 class="project-label">Technologies</h4>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">Prophet</span>
+              <span class="chip">XGBoost</span>
+              <span class="chip">Plotly Dash</span>
+            </div>
+            <a class="btn ghost" href="https://github.com/qm-pallasigui-arch/Antipolo-dashboard">GitHub repo ↗</a>
+          </div>
+          <div class="project-role">
+            <h4 class="project-label">My role</h4>
+            <ul>
+              <li>Trained Prophet models for trend and seasonality as the baseline.</li>
+              <li>Built the hybrid model: XGBoost trained on Prophet's residual errors.</li>
+              <li>Conducted bug testing and QA for the system to ensure stability.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-media" style="--tint:#e9efe6">
+          <img src="assets/img/cesplla.jpg" alt="Enrollment System Dashboard">
+        </div>
+        <div class="project-body">
+          <div>
+            <p class="project-meta">Academic project · 2026</p>
+            <h3>CESPLLA</h3>
+            <p class="project-desc">An enrollment system for Precious Little Lights Academy, which includes modifying student records, class scheduling, billing, and academic reports.</p>
+            <h4 class="project-label">Technologies</h4>
+            <div class="chips">
+              <span class="chip">Java</span>
+              <span class="chip">Java Swing</span>
+              <span class="chip">JavaMail (SMTP)</span>
+              <span class="chip">PostgreSQL</span>
+            </div>
+            <p class="project-note">Source is private (P.I. records and school processes).</p>
+          </div>
+          <div class="project-role">
+            <h4 class="project-label">My role</h4>
+            <ul>
+              <li>Implemented role-based access control for Admin, Teacher, and Registrar accounts.</li>
+              <li>Designed the end-to-end UI/UX of the platform.</li>
+              <li>Performed system-wide bug testing and QA to ensure stability.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-media" style="--tint:#eef0e9">
+          <img src="assets/img/securetext.jpg" alt="SecureText Extension">
+        </div>
+        <div class="project-body">
+          <div>
+            <p class="project-meta">Academic project · 2026</p>
+            <h3>SecureText</h3>
+            <p class="project-desc">A browser extension that loads, encrypts and decrypts highlighted text from websites with multiple ciphers.</p>
+            <h4 class="project-label">Technologies</h4>
+            <div class="chips">
+              <span class="chip">JavaScript</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+            </div>
+            <a class="btn ghost" href="https://github.com/liensm/SecureText">GitHub repo ↗</a>
+          </div>
+          <div class="project-role">
+            <h4 class="project-label">My role</h4>
+            <ul>
+              <li>Built the extension user interface in HTML and CSS.</li>
+              <li>Implemented encryption and decryption logic in JavaScript.</li>
+              <li>Loaded highlighted text from the active browser tab.</li>
+              <li>Added one-click copy of the transformed text to the clipboard.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2>About</h2>
+        <p>I'm Neil, a 4th-year Computer Science student at the Technological Institute of the Philippines in Quezon City, with a Data Science elective.</p>
+        <p>With a solid foundation of software development fundamentals and programming logic, I enjoy building software solutions for users. I am excited to learn and explore new development tools and modern workflows like agentic coding to grow my skills as a developer. </p>
+      </div>
+      <div>
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <p>Python, Java, JavaScript</p>
+        </div>
+        <div class="skill-group">
+          <h3>Frameworks &amp; UI</h3>
+          <p>React, Flutter, Plotly Dash, Java Swing</p>
+        </div>
+        <div class="skill-group">
+          <h3>Data &amp; ML</h3>
+          <p>PostgreSQL, Prophet, XGBoost</p>
+        </div>
+        <div class="skill-group">
+          <h3>Other &amp; tools</h3>
+          <p>Git, Opencode, Windows</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Looking for a software developer for your team?</h2>
+      <p class="lede">Please contact me through my email or phone number.</p>
+      <a class="email" href="mailto:neilseandeocampomejia@gmail.com">neilseandeocampomejia@gmail.com</a>
+      <div class="contact-links">
+        <a href="tel:+639260233792">(+63) 926-023-3792</a>
+        <a href="https://github.com/liensm">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/neil-sean-mejia-2857ba453">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  const itr = document.querySelector('.projects-track');
+  document.querySelectorAll('[data-scroll]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const card = itr.querySelector('.project');
+      const step = card.getBoundingClientRect().width + parseFloat(getComputedStyle(itr).columnGap);
+      itr.scrollBy({ 
+        left: Number(btn.dataset.scroll) * step, behavior: 'smooth' 
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
